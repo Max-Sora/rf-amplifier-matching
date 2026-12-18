@@ -1,0 +1,9 @@
+design,side,element,value,normalized,series_damping_ohm_per_side
+focus,input,series C pF,2.9000000000000004,-0.5776948932555184,4
+focus,input,shunt L nH,2.7,-1.551217768926855,4
+focus,output,series L nH,5.1000000000000005,1.2176813125314039,4
+focus,output,open,0.0,0.0,4
+wide,input,series L nH,1.7,0.40589377084380124,12
+wide,input,shunt C pF,1.8,1.0744246875277093,12
+wide,output,series L nH,4.2,1.0027963750258622,12
+wide,output,shunt C pF,0.3,0.1790707812546182,12
